@@ -1,16 +1,20 @@
-## Hi there 👋
+### 👋 Hi there! I'm Aswin
 
-<!--
-**aswin-builds/aswin-builds** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓  BCA graduate (pursuing final completion) | Cybersecurity & Web Dev Enthusiast  
+💻 Developer of AI Portfolio Builder "FolioMate"   
+📫 Reach me at: aswinkrishna596@gmail.com  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ **Tech Stack:**  
+- Full-Stack Development (React, Next.js, Node.js, PHP)
+- Cybersecurity Fundamentals
+- Database: PostgreSQL, Firebase
+- Tools: Git, GitHub, VS Code
+
+🗂️ **Other Tools & Skills:**  
+- MS Word (Documentation)  
+- MS Excel (Data Handling & Reports)  
+- PowerPoint (Presentation & Project Demos)
+
+🌱 Currently learning: Advanced Web Security, DevOps  
